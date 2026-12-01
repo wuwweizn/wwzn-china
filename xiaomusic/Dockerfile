@@ -1,4 +1,4 @@
-FROM hanxi/xiaomusic:latest
+FROM hanxi/xiaomusic:v0.6.1
 
 ARG BUILD_ARCH=amd64
 
@@ -7,7 +7,7 @@ LABEL \
     io.hass.description="使用小爱音箱播放音乐，音乐使用 yt-dlp 下载。" \
     io.hass.arch="${BUILD_ARCH}" \
     io.hass.type="addon" \
-    io.hass.version="0.3.101" \
+    io.hass.version="0.6.1" \
     maintainer="wuwweizn"
 
 EXPOSE 8090

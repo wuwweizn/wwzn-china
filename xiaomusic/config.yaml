@@ -1,5 +1,5 @@
 name: XiaoMusic
-version: "0.3.9"
+version: "0.6.1"
 slug: xiaomusic
 description: 使用小爱音箱播放音乐，音乐使用 yt-dlp 下载。
 url: https://github.com/hanxi/xiaomusic
@@ -7,7 +7,6 @@ arch:
   - amd64
   - aarch64
   - armv7
-image: ghcr.io/wuwweizn/xiaomusic-{arch}
 ports:
   8090/tcp: 58090
 ports_description:
