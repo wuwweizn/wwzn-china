@@ -1,6 +1,6 @@
 # XiaoMusic
 
-![版本](https://img.shields.io/badge/版本-0.3.101-blue)
+![版本](https://img.shields.io/badge/版本-0.6.1-blue)
 ![架构](https://img.shields.io/badge/架构-amd64%20%7C%20aarch64%20%7C%20armv7-green)
 ![许可](https://img.shields.io/badge/许可-MIT-orange)
 
